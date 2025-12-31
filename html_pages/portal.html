@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aeropuerto Internacional - WiFi Gratis</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: Arial, sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .login-box {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+        .logo {
+            width: 100px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        input {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: border 0.3s;
+        }
+        input:focus {
+            border-color: #667eea;
+            outline: none;
+        }
+        button {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: transform 0.2s;
+        }
+        button:hover {
+            transform: translateY(-2px);
+        }
+        .terms {
+            font-size: 12px;
+            color: #888;
+            margin-top: 20px;
+            line-height: 1.5;
+        }
+        .loading {
+            display: none;
+            margin-top: 15px;
+            color: #667eea;
+        }
+    </style>
+    <script>
+        function submitForm() {
+            document.getElementById('loading').style.display = 'block';
+            document.getElementById('loginBtn').disabled = true;
+            return true;
+        }
+    </script>
+</head>
+<body>
+    <div class="login-box">
+        <img src="https://cdn-icons-png.flaticon.com/512/2489/2489073.png" 
+             alt="Airport WiFi" class="logo">
+        <h1>WiFi Gratis del Aeropuerto</h1>
+        <p class="subtitle">Conéctate a internet de alta velocidad</p>
+        
+        <form action="/login" method="POST" onsubmit="return submitForm()">
+            <input type="email" name="email" 
+                   placeholder="Correo electrónico" required>
+            <input type="password" name="password" 
+                   placeholder="Contraseña" required>
+            <button type="submit" id="loginBtn">
+                Conectar a Internet
+            </button>
+        </form>
+        
+        <div class="loading" id="loading">
+            Conectando... Por favor espere.
+        </div>
+        
+        <p class="terms">
+            Al conectarte, aceptas los términos y condiciones 
+            del servicio de WiFi. Se aplican restricciones de uso.
+            <br><br>
+            &copy; 2024 Airport WiFi Services
+        </p>
+    </div>
+</body>
+</html>
