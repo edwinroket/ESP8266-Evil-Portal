@@ -5,7 +5,7 @@
 #define AP_SSID "WiFi Visitas"       // Nombre de la red
 #define AP_PASSWORD ""                   // Sin contraseña
 #define AP_CHANNEL 6                     // Canal WiFi (1-13)
-#define AP_MAX_CONNECTIONS 8             // Máximo de clientes
+#define AP_MAX_CONNECTIONS 9             // Máximo de clientes
 #define AP_HIDDEN false                  // Red visible
 
 // =================== CONFIGURACIÓN DNS ===================
@@ -24,7 +24,7 @@ enum PortalType {
 };
 
 // =================== CONFIGURACIÓN PRINCIPAL ===================
-#define CURRENT_PORTAL GENERIC           // Cambia a OUTLOOK, GMAIL o GENERIC
+#define CURRENT_PORTAL GMAIL           // Cambia a OUTLOOK, GMAIL o GENERIC
 #define ADMIN_PASSWORD "admin123"
 
 #endif
